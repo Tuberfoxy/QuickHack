@@ -1,0 +1,32 @@
+ARASAKA // ICEBREAKER — PACOTE EDITÁVEL
+=========================================
+
+COMO TESTAR NO CELULAR
+1. Baixe e extraia o ZIP no celular.
+2. Abra index.html com Chrome, Firefox ou outro navegador.
+3. Se o gerenciador de arquivos não oferecer a opção, use um editor de código com pré-visualização HTML.
+4. O jogo funciona localmente; não precisa de internet.
+
+COMO JOGAR
+- Escolha a dificuldade e a velocidade.
+- Toque em INICIAR HACK.
+- Toque nos códigos da matriz que aparecem em SEQUENCE REQUIRED.
+- A ordem não importa; cada código é capturado uma vez.
+- A matriz sobe e recebe novas linhas até concluir o hack ou o tempo acabar.
+- Use PAUSAR, RETOMAR e REINICIAR quando necessário.
+
+ARQUIVOS
+- index.html: estrutura e textos.
+- styles.css: cores, fontes, layout e adaptação para telas pequenas.
+- script.js: códigos, dificuldades, tempo e regras.
+- LEIA-ME.txt: estas instruções.
+
+PERSONALIZAÇÃO
+Em script.js:
+- CODES: lista de códigos de dois caracteres.
+- DIFFICULTIES: columns (colunas), rows (linhas iniciais), required (códigos a encontrar) e seconds (tempo).
+Em styles.css:
+- --yellow, --cyan e --red controlam as cores principais.
+
+DICA
+Para testar as mudanças, salve os arquivos e atualize a página no navegador.
