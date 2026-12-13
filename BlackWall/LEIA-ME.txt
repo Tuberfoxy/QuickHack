@@ -1,0 +1,3 @@
+BLACKWALL TERMINAL — V15
+
+Na cena final, o chip aparece sozinho, sem mensagens ou legendas. Ele permanece parado e desaparece gradualmente no mesmo lugar, sem sair pelas bordas da tela. O restante da sequência foi preservado da V14.
