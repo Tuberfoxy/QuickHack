@@ -1,1 +1,0 @@
-BLACKWALL TERMINAL — V9\n\nNesta versão, ao executar o comando secreto, a interface se desfaz em pequenos blocos de luz azul. Os fragmentos descem e convergem para a região central inferior, como se os dados fossem sugados para um ponto de extração.\n\nEdite index.html, style.css e script.js. Publique os três arquivos juntos no GitHub Pages.\n
